@@ -1,0 +1,7 @@
+{
+  "name": "AI Avatar Studio",
+  "description": "An AI-powered application that transforms a single portrait photo into 10 stunning, distinct avatar styles. Leveraging Gemini and Nano Banana models, users can generate high-quality avatars for social media, professional profiles, and creative projects.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Avatar Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'primary': '#FF8C42',
+              'secondary': '#FFD166',
+              'accent': '#7FDBFF',
+              'dark-bg': '#0F141A',
+              'light-text': '#FFFFFF',
+              'sub-text': '#B0BEC5',
+              'highlight-glow': '#FFE066',
+              'button-hover': '#06D6A0',
+              'surface-soft': '#1F2D3D',
+              'accent-pulse': '#8F94FB',
+              'card-bg': '#2B2E3A',
+            },
+            boxShadow: {
+              'glow-yellow': '0 0 20px 8px rgba(255, 214, 102, 0.4)',
+              'glow-blue': '0 0 20px 8px rgba(78, 84, 200, 0.5)',
+              'glow-neon-purple': '0 0 15px 4px rgba(143, 148, 251, 0.4)',
+            },
+            keyframes: {
+              'gradient-bg': {
+                '0%, 100%': { 'background-position': '0% 50%' },
+                '50%': { 'background-position': '100% 50%' },
+              },
+              'shimmer': {
+                '0%': { 'background-position': '-200% 0' },
+                '100%': { 'background-position': '200% 0' },
+              },
+              'pulse-neon': {
+                '0%, 100%': { opacity: 1, transform: 'scale(1)' },
+                '50%': { opacity: 0.7, transform: 'scale(1.05)' },
+              },
+              'vibrate-fast': {
+                '0%, 100%': { transform: 'translateX(0)' },
+                '20%': { transform: 'translateX(-1px)' },
+                '40%': { transform: 'translateX(1px)' },
+                '60%': { transform: 'translateX(1px)' },
+                '80%': { transform: 'translateX(-1px)' },
+              }
+            },
+            animation: {
+              'gradient-bg': 'gradient-bg 15s ease infinite',
+              'shimmer': 'shimmer 4s linear infinite',
+              'pulse-neon': 'pulse-neon 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'vibrate-fast': 'vibrate-fast 0.2s linear',
+            }
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.24.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-dark-bg">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
